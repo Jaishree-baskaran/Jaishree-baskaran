@@ -1,9 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="150" viewBox="0 0 420 150" fill="none">
-  <rect x="0.5" y="0.5" width="419" height="149" rx="8" fill="#101010" stroke="#292929"/>
-  <text x="24" y="34" fill="#A6A6A6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.5">03 / 3D × GEOSPATIAL</text>
-  <text x="24" y="64" fill="#F5F5F5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="600">Amaravati 3D</text>
-  <text x="24" y="90" fill="#A6A6A6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13">Interactive 3D spatial visualization and</text>
-  <text x="24" y="108" fill="#A6A6A6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13">urban digital-twin exploration in TypeScript.</text>
-  <line x1="24" y1="126" x2="396" y2="126" stroke="#292929" stroke-width="1"/>
-  <text x="24" y="140" fill="#F5F5F5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">TYPESCRIPT · GITHUB REPOSITORY ↗</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="165" viewBox="0 0 240 165" fill="none">
+  <defs>
+    <linearGradient id="gridFade" x1="0" y1="0" x2="240" y2="85" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A6A6A6" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#F5F5F5" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#A6A6A6" stop-opacity="0.15"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="239" height="164" rx="10"/>
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="239" height="164" rx="10" fill="#0D0D0D" stroke="#292929"/>
+  <g clip-path="url(#cardClip)" stroke="url(#gridFade)" stroke-width="0.75">
+    <path d="M-10 42 L35 55 L75 30 L120 48 L165 22 L210 42 L250 28"/>
+    <path d="M-10 54 L35 67 L75 42 L120 60 L165 34 L210 54 L250 40"/>
+    <path d="M-10 66 L35 79 L75 54 L120 72 L165 46 L210 66 L250 52"/>
+    <path d="M-10 78 L35 91 L75 66 L120 84 L165 58 L210 78 L250 64"/>
+    <path d="M35 55 L35 95 M75 30 L75 72 M120 48 L120 90 M165 22 L165 65 M210 42 L210 85" stroke-opacity="0.45"/>
+    <path d="M35 55 L75 42 L120 48 L165 34 L210 42" stroke-opacity="0.3"/>
+  </g>
+  <text x="18" y="118" fill="#F5F5F5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="600">Amaravati 3D ↗</text>
+  <text x="18" y="137" fill="#A6A6A6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11.5">3D GIS visualization &amp;</text>
+  <text x="18" y="151" fill="#A6A6A6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11.5">AI-based change detection</text>
 </svg>
