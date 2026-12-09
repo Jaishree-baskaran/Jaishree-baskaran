@@ -2,25 +2,9 @@
   <img src="./assets/hero-blackhole.jpg" alt="THE JB - Building intelligent systems that solve real problems." width="100%" />
 </p>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>About Me</h3>
-      <p>
-        Hey, I'm <strong>Jaishree (JB)</strong> &mdash; a computer science student who loves building useful, intelligent systems. I work at the intersection of AI, data, and design, and I'm always curious about how things work (and how to make them better).
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Currently Exploring</h3>
-      <ul>
-        <li>Machine Learning &amp; Computer Vision</li>
-        <li>Full-stack Development (React, FastAPI, Next.js)</li>
-        <li>Data Analysis &amp; Visualization</li>
-        <li>AI-driven Research &amp; Software Engineering</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./assets/about-exploring.svg" alt="About Me and Currently In My Head" width="100%" />
+</p>
 
 <br />
 

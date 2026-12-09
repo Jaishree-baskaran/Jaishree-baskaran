@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="392" viewBox="0 0 860 392" fill="none">
+  <rect x="0.5" y="0.5" width="859" height="391" rx="8" fill="#070707" stroke="#292929"/>
+
+  <!-- LEFT COLUMN (ASYMMETRIC ~38%): ABOUT ME -->
+  <text x="32" y="42" fill="#A6A6A6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="2.5">ABOUT ME</text>
+  <line x1="32" y1="54" x2="64" y2="54" stroke="#A6A6A6" stroke-width="1"/>
+
+  <text x="32" y="100" fill="#F5F5F5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="32" font-weight="700" letter-spacing="-0.5">I'm Jay</text>
+
+  <text x="32" y="138" fill="#E5E5E5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="500">a very curious techy...</text>
+  <text x="32" y="158" fill="#E5E5E5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="500">on my knees for success.</text>
+
+  <line x1="32" y1="182" x2="324" y2="182" stroke="#1E1E1E" stroke-width="1"/>
+
+  <text x="32" y="210" fill="#A6A6A6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5">i experiment with my own patients and ai</text>
+  <text x="32" y="230" fill="#A6A6A6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5">also some times...have huge dreams and</text>
+  <text x="32" y="250" fill="#A6A6A6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5">partly confused with the path ngl.</text>
+
+  <text x="32" y="286" fill="#D4D4D4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5">but hey we're here to experience life,</text>
+  <text x="32" y="306" fill="#D4D4D4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5">build things and figure it out along the way.</text>
+
+  <!-- VERTICAL SILVER/GRAPHITE DIVIDER -->
+  <line x1="358" y1="30" x2="358" y2="362" stroke="#292929" stroke-width="1"/>
+  <line x1="358" y1="126" x2="358" y2="266" stroke="#525252" stroke-width="1"/>
+
+  <!-- RIGHT COLUMN (ASYMMETRIC ~62%): CURRENTLY IN MY HEAD -->
+  <text x="394" y="42" fill="#A6A6A6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="2.5">CURRENTLY IN MY HEAD</text>
+  <line x1="394" y1="54" x2="426" y2="54" stroke="#A6A6A6" stroke-width="1"/>
+
+  <!-- 01 -->
+  <text x="394" y="96" fill="#F5F5F5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="22" font-weight="700">01</text>
+  <text x="440" y="88" fill="#F5F5F5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.8">&#x2014; INTELLIGENCE</text>
+  <text x="440" y="107" fill="#A6A6A6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12">Machine Learning, Computer Vision, neural networks</text>
+  <text x="440" y="123" fill="#A6A6A6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12">and systems that learn.</text>
+
+  <line x1="394" y1="140" x2="826" y2="140" stroke="#222222" stroke-width="1"/>
+
+  <!-- 02 -->
+  <text x="394" y="176" fill="#F5F5F5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="22" font-weight="700">02</text>
+  <text x="440" y="168" fill="#F5F5F5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.8">&#x2014; ENGINEERING</text>
+  <text x="440" y="187" fill="#A6A6A6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12">Full-stack architecture, backend engineering,</text>
+  <text x="440" y="203" fill="#A6A6A6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12">APIs and building things that scale.</text>
+
+  <line x1="394" y1="220" x2="826" y2="220" stroke="#222222" stroke-width="1"/>
+
+  <!-- 03 -->
+  <text x="394" y="256" fill="#F5F5F5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="22" font-weight="700">03</text>
+  <text x="440" y="248" fill="#F5F5F5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.8">&#x2014; DISCOVERY</text>
+  <text x="440" y="267" fill="#A6A6A6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12">Data, scientific computing, astronomy</text>
+  <text x="440" y="283" fill="#A6A6A6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12">and questions that don't have easy answers.</text>
+
+  <line x1="394" y1="300" x2="826" y2="300" stroke="#222222" stroke-width="1"/>
+
+  <!-- 04 -->
+  <text x="394" y="336" fill="#F5F5F5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="22" font-weight="700">04</text>
+  <text x="440" y="328" fill="#F5F5F5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.8">&#x2014; EXPRESSION</text>
+  <text x="440" y="347" fill="#A6A6A6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12">Interfaces, visual storytelling and making</text>
+  <text x="440" y="363" fill="#A6A6A6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12">technology feel as good as it works.</text>
+</svg>
