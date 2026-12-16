@@ -21,5 +21,5 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=Jaishree-baskaran&show_icons=true&disable_animations=true&bg_color=050505&title_color=F5F5F5&text_color=A6A6A6&icon_color=F5F5F5&ring_color=F5F5F5&border_color=292929" alt="GitHub Stats" width="52%" />&nbsp;<img src="./assets/most-used-languages.svg" alt="Most Used Languages" width="45%" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Jaishree-baskaran&show_icons=true&disable_animations=true&bg_color=050505&title_color=F5F5F5&text_color=A6A6A6&icon_color=F5F5F5&ring_color=F5F5F5&border_color=292929" alt="GitHub Stats" width="56%" />&nbsp;<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Jaishree-baskaran&layout=compact&disable_animations=true&bg_color=050505&title_color=F5F5F5&text_color=A6A6A6&border_color=292929" alt="Most Used Languages" width="41%" />
 </p>
